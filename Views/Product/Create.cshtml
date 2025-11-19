@@ -1,0 +1,24 @@
+﻿@model Products
+@{
+    ViewData["Title"] = "  Add new Product";
+}
+<div>
+
+   Create new Product
+
+    <form asp-action="Create" method="post">
+       <label for="Name" class=" form-label">Name</label>
+       <input asp-for="Name" class="form-control mb-2"/>
+       <span asp-validation-for="Name" class="text-bg-danger"></span>
+       <br />
+        <label for="Description" class=" form-label">Description</label>
+        <input asp-for="Description" class="form-control mb-2" />
+        <span asp-validation-for="Description" class="text-bg-danger"></span>
+        <br />
+        <label for="Image" class=" form-label">Image</label>
+        <input asp-for="Image" class="form-control mb-2" />
+        <br />
+        <button type="submit" class=" btn btn-primary">Submit</button>
+   
+   </form>
+</div>
