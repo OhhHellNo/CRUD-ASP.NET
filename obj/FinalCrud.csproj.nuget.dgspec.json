@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "E:\\Dotnet\\FinalCrud\\FinalCrud.csproj": {}
+    "C:\\Users\\shara\\OneDrive\\Desktop\\CRUD-ASP.NET\\FinalCrud.csproj": {}
   },
   "projects": {
-    "E:\\Dotnet\\FinalCrud\\FinalCrud.csproj": {
+    "C:\\Users\\shara\\OneDrive\\Desktop\\CRUD-ASP.NET\\FinalCrud.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "E:\\Dotnet\\FinalCrud\\FinalCrud.csproj",
+        "projectUniqueName": "C:\\Users\\shara\\OneDrive\\Desktop\\CRUD-ASP.NET\\FinalCrud.csproj",
         "projectName": "FinalCrud",
-        "projectPath": "E:\\Dotnet\\FinalCrud\\FinalCrud.csproj",
+        "projectPath": "C:\\Users\\shara\\OneDrive\\Desktop\\CRUD-ASP.NET\\FinalCrud.csproj",
         "packagesPath": "C:\\Users\\shara\\.nuget\\packages\\",
-        "outputPath": "E:\\Dotnet\\FinalCrud\\obj\\",
+        "outputPath": "C:\\Users\\shara\\OneDrive\\Desktop\\CRUD-ASP.NET\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
