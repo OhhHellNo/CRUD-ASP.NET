@@ -19,53 +19,57 @@ build_property.TargetFrameworkIdentifier = .NETCoreApp
 build_property.TargetFrameworkVersion = v10.0
 build_property.RootNamespace = FinalCrud
 build_property.RootNamespace = FinalCrud
-build_property.ProjectDir = E:\Dotnet\FinalCrud\
+build_property.ProjectDir = C:\Users\shara\OneDrive\Desktop\CRUD-ASP.NET\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 9.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = E:\Dotnet\FinalCrud
+build_property.MSBuildProjectDirectory = C:\Users\shara\OneDrive\Desktop\CRUD-ASP.NET
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 10.0
 build_property.EnableCodeStyleSeverity = 
 
-[E:/Dotnet/FinalCrud/Views/Home/About.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Home/About.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxBYm91dC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/Home/Index.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/Home/Privacy.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/Product/Create.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Product/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/Product/Index.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Product/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/Shared/Error.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Product/Update.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcUHJvZHVjdFxVcGRhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/_ViewImports.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/_ViewStart.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[E:/Dotnet/FinalCrud/Views/Shared/_Layout.cshtml]
+[C:/Users/shara/OneDrive/Desktop/CRUD-ASP.NET/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-8p4sdvaqsr
